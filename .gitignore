@@ -1,0 +1,5 @@
+esp32-cam/secrets.h
+worker/wrangler.toml
+.wrangler/
+.dev.vars
+.env

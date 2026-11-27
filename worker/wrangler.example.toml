@@ -1,0 +1,11 @@
+# 複製成 wrangler.toml 後填入自己的 KV namespace id
+name = "line-camera-alert"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+[[kv_namespaces]]
+binding = "STATUS_KV"
+id = "YOUR_KV_NAMESPACE_ID"
+
+# 以下機密請用 `wrangler secret put <名稱>` 設定，不要寫在檔案裡：
+# LINE_CHANNEL_ACCESS_TOKEN、LINE_CHANNEL_SECRET、LINE_USER_ID、DEVICE_API_KEY
